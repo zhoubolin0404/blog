@@ -263,6 +263,101 @@ window.Quarto = {
 \end{aligned}
 \]</span></p>
 <p>The two products have the same real and imaginary parts. Thus <span class="math inline">\((\alpha\beta)\lambda=\alpha(\beta\lambda)\)</span> for all <span class="math inline">\(\alpha,\beta,\lambda\in\mathbb{C}\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 4
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\(\lambda(\alpha+\beta)=\lambda\alpha+\lambda\beta\)</span> for all <span class="math inline">\(\alpha,\beta,\lambda\in\mathbb{C}\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(\alpha,\beta,\lambda\in\mathbb{C}\)</span> be arbitrary. Write <span class="math inline">\(\alpha=a+bi\)</span>, <span class="math inline">\(\beta=c+di\)</span>, and <span class="math inline">\(\lambda=e+fi\)</span>, where <span class="math inline">\(a,b,c,d,e,f\in\mathbb{R}\)</span>.</p>
+<p>By the definitions of complex addition and multiplication, together with the distributive law and the commutative laws for addition and multiplication in <span class="math inline">\(\mathbb{R}\)</span>, we have</p>
+<p><span class="math display">\[
+\begin{aligned}
+\lambda(\alpha+\beta) &amp;= (e+fi)\bigl[(a+bi)+(c+di)\bigr]\\
+&amp;= (e+fi)\bigl[(a+c)+(b+d)i\bigr]\\
+&amp;= e(a+c)+e(b+d)i+f(a+c)i-f(b+d)\\
+&amp;= (ae-bf)+(af+be)i+(ce-df)+(cf+de)i\\
+&amp;= \lambda\alpha+\lambda\beta
+\end{aligned}
+\]</span></p>
+<p>Since <span class="math inline">\(\alpha\)</span>, <span class="math inline">\(\beta\)</span>, and <span class="math inline">\(\lambda\)</span> were arbitrary, the equality holds for all <span class="math inline">\(\alpha,\beta,\lambda\in\mathbb{C}\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 5
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that for every <span class="math inline">\(\alpha\in\mathbb{C}\)</span>, there exists a unique <span class="math inline">\(\beta\in\mathbb{C}\)</span> such that <span class="math inline">\(\alpha+\beta=0\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(\alpha\in\mathbb{C}\)</span> be arbitrary. Write <span class="math inline">\(\alpha=a+bi\)</span>, where <span class="math inline">\(a,b\in\mathbb{R}\)</span>.</p>
+<p>To show existence, let <span class="math inline">\(\beta=(-a)+(-b)i\)</span>. By the definition of complex addition, we have</p>
+<p><span class="math display">\[
+\begin{aligned}
+\alpha+\beta
+&amp;=(a+bi)+\bigl[(-a)+(-b)i\bigr]\\
+&amp;=\bigl[a+(-a)\bigr]+\bigl[b+(-b)\bigr]i\\
+&amp;=0+0i\\
+&amp;=0
+\end{aligned}
+\]</span></p>
+<p>To show uniqueness, suppose that <span class="math inline">\(\gamma=c+di\)</span>, where <span class="math inline">\(c,d\in\mathbb{R}\)</span>, also satisfies <span class="math inline">\(\alpha+\gamma=0\)</span>. By the definition of complex addition, we have</p>
+<p><span class="math display">\[
+(a+c)+(b+d)i=0+0i.
+\]</span></p>
+<p>Equating real and imaginary parts gives <span class="math inline">\(a+c=0\)</span> and <span class="math inline">\(b+d=0\)</span>. Thus <span class="math inline">\(c=-a\)</span> and <span class="math inline">\(d=-b\)</span>, so <span class="math inline">\(\gamma=(-a)+(-b)i=\beta\)</span>.</p>
+<p>Since <span class="math inline">\(\alpha\)</span> was arbitrary, for every <span class="math inline">\(\alpha\in\mathbb{C}\)</span> there exists a unique <span class="math inline">\(\beta\in\mathbb{C}\)</span> such that <span class="math inline">\(\alpha+\beta=0\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 6
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that for every <span class="math inline">\(\alpha\in\mathbb{C}\)</span> with <span class="math inline">\(\alpha\ne 0\)</span>, there exists a unique <span class="math inline">\(\beta\in\mathbb{C}\)</span> such that <span class="math inline">\(\alpha\beta=1\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(\alpha\in\mathbb{C}\)</span> with <span class="math inline">\(\alpha\ne 0\)</span> be arbitrary. Write <span class="math inline">\(\alpha=a+bi\)</span>, where <span class="math inline">\(a,b\in\mathbb{R}\)</span>. Since <span class="math inline">\(\alpha\ne 0\)</span>, at least one of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> is nonzero, so <span class="math inline">\(a^2+b^2&gt;0\)</span></p>
+<p>To show existence, let <span class="math inline">\(\beta=\frac{a}{a^2+b^2}-\frac{b}{a^2+b^2}i\)</span>. By the definition of complex multiplication, we have</p>
+<p><span class="math display">\[
+\begin{aligned}
+\alpha\beta &amp;= (a\times\frac{a}{a^2+b^2}+b\times\frac{b}{a^2+b^2})+(a\times\frac{b}{a^2+b^2}-b\times\frac{a}{a^2+b^2})i\\
+&amp;= 1+0i
+\end{aligned}
+\]</span></p>
+<p>To show uniqueness, suppose that <span class="math inline">\(\gamma=c+di\)</span>, where <span class="math inline">\(c,d\in\mathbb{R}\)</span>, also satisfies <span class="math inline">\(\alpha\gamma=1\)</span>. By the definition of complex multiplication, we have</p>
+<p><span class="math display">\[
+\alpha\gamma=(ac-bd)+(ad+bc)i=1+0i.
+\]</span></p>
+<p>Equating real and imaginary parts gives</p>
+<p><span class="math display">\[
+\begin{cases}
+ac-bd=1,\\
+ad+bc=0.
+\end{cases}
+\]</span></p>
+<p>Multiplying the first equation by <span class="math inline">\(a\)</span> and the second by <span class="math inline">\(b\)</span>, then adding, gives <span class="math inline">\((a^2+b^2)c=a\)</span>. Multiplying the second equation by <span class="math inline">\(a\)</span> and subtracting <span class="math inline">\(b\)</span> times the first gives <span class="math inline">\((a^2+b^2)d=-b\)</span>. Since <span class="math inline">\(a^2+b^2&gt;0\)</span>, it follows that</p>
+<p><span class="math display">\[
+c=\frac{a}{a^2+b^2}
+\qquad\text{and}\qquad
+d=-\frac{b}{a^2+b^2}
+\]</span></p>
+<p>Thus <span class="math inline">\(\gamma=\beta\)</span>.</p>
+<p>Since <span class="math inline">\(\alpha\)</span> was arbitrary, every nonzero <span class="math inline">\(\alpha\in\mathbb{C}\)</span> has a unique <span class="math inline">\(\beta\in\mathbb{C}\)</span> such that <span class="math inline">\(\alpha\beta=1\)</span>. <span class="math inline">\(\square\)</span></p>
 
 
 
