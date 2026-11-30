@@ -358,6 +358,233 @@ d=-\frac{b}{a^2+b^2}
 \]</span></p>
 <p>Thus <span class="math inline">\(\gamma=\beta\)</span>.</p>
 <p>Since <span class="math inline">\(\alpha\)</span> was arbitrary, every nonzero <span class="math inline">\(\alpha\in\mathbb{C}\)</span> has a unique <span class="math inline">\(\beta\in\mathbb{C}\)</span> such that <span class="math inline">\(\alpha\beta=1\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 7
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that</p>
+<p><span class="math display">\[
+\frac{-1+\sqrt{3}i}{2}
+\]</span></p>
+<p>is a cube root of 1 (meaning that its cube equals 1).</p>
+</div>
+</div>
+<p><strong>Proof.</strong> Since <span class="math inline">\(i^2=-1\)</span>, we have</p>
+<p><span class="math display">\[
+\begin{aligned}
+\biggl(\frac{-1+\sqrt{3}i}{2}\biggr)^3 &amp;= \biggl(\frac{-1+\sqrt{3}i}{2}\biggr)^2\biggl(\frac{-1+\sqrt{3}i}{2}\biggr)\\
+&amp;= \biggl(\frac{-1-\sqrt{3}i}{2}\biggr)\biggl(\frac{-1+\sqrt{3}i}{2}\biggr)\\
+&amp;= 1
+\end{aligned}
+\]</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 8
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Find two distinct square roots of <span class="math inline">\(i\)</span>.</p>
+</div>
+</div>
+<p><strong>Solution.</strong> Let <span class="math inline">\(\alpha=a+bi\)</span> where <span class="math inline">\(a,b\in\mathbb{R}\)</span>. Suppose that <span class="math inline">\(\alpha^2=i\)</span>. Then</p>
+<p><span class="math display">\[
+(a^2-b^2)+2abi=i
+\]</span></p>
+<p>Equating real and imaginary parts gives</p>
+<p><span class="math display">\[
+\begin{cases}
+a^2-b^2=0,\\
+2ab=1
+\end{cases}
+\]</span></p>
+<p>Since <span class="math inline">\(a^2-b^2=(a+b)(a-b)=0\)</span>, either <span class="math inline">\(a+b=0\)</span> or <span class="math inline">\(a-b=0\)</span>. If <span class="math inline">\(a+b=0\)</span>, then <span class="math inline">\(b=-a\)</span>, so <span class="math inline">\(2ab=-2a^2\leq 0\)</span>, which contradicts <span class="math inline">\(2ab=1\)</span>.</p>
+<p>Therefore <span class="math inline">\(a-b=0\)</span>, so <span class="math inline">\(a=b\)</span>. Substituting into <span class="math inline">\(2ab=1\)</span> gives <span class="math inline">\(2a^2=1\)</span>, and hence <span class="math inline">\(a=b=\pm\frac{\sqrt{2}}{2}\)</span>. The two values of <span class="math inline">\(\alpha\)</span> are</p>
+<p><span class="math display">\[
+\alpha=\frac{\sqrt{2}}{2}+\frac{\sqrt{2}}{2}i
+\qquad\text{or}\qquad
+\alpha=-\frac{\sqrt{2}}{2}-\frac{\sqrt{2}}{2}i.
+\]</span></p>
+<p>Both values satisfy <span class="math inline">\(a^2-b^2=0\)</span> and <span class="math inline">\(2ab=1\)</span>, so each squares to <span class="math inline">\(i\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 9
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Find <span class="math inline">\(x\in\mathbb{R}^4\)</span> such that</p>
+<p><span class="math display">\[
+(4,-3,1,7)+2x=(5,9,-6,8).
+\]</span></p>
+</div>
+</div>
+<p><strong>Solution.</strong></p>
+<p><span class="math display">\[
+\begin{aligned}
+x &amp;=\frac{(5,9,-6,8)-(4,-3,1,7)}{2}\\
+&amp;= \frac{(1,12,-7,1)}{2}\\
+&amp;= \left(\frac{1}{2},6,-\frac{7}{2},\frac{1}{2}\right)
+\end{aligned}
+\]</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 10
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Explain why there does not exist <span class="math inline">\(\lambda\in\mathbb{C}\)</span> such that</p>
+<p><span class="math display">\[
+\lambda(2-3i,5+4i,-6+7i)=(12-5i,7+22i,-32-9i)
+\]</span></p>
+</div>
+</div>
+<p>Suppose, for contradiction, that there exists <span class="math inline">\(\lambda=a+bi\)</span>, where <span class="math inline">\(a,b\in\mathbb{R}\)</span>, satisfying the given equation. Expanding the products and equating the real and imaginary parts in each coordinate gives <span class="math display">\[
+\begin{cases}
+2a+3b=12,\\
+3a-2b=5,\\
+5a-4b=7,\\
+4a+5b=22,\\
+6a+7b=32,\\
+6b-7a=9
+\end{cases}
+\]</span></p>
+<p>Multiplying the first equation by <span class="math inline">\(2\)</span> and the second by <span class="math inline">\(3\)</span>, then adding, gives <span class="math display">\[
+13a=39
+\]</span> Thus <span class="math inline">\(a=3\)</span>. Substituting into <span class="math inline">\(2a+3b=12\)</span> gives <span class="math inline">\(b=2\)</span>.</p>
+<p>However, for these values of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>, <span class="math display">\[
+6b-7a=6(2)-7(3)=-9,
+\]</span> which contradicts the last equation, <span class="math inline">\(6b-7a=9\)</span>. Therefore no such <span class="math inline">\(\lambda\in\mathbb{C}\)</span> exists. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 11
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\((x+y)+z=x+(y+z)\)</span> for all <span class="math inline">\(x,y,z\in\mathbb{F}^n\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(x,y,z\in\mathbb{F}^n\)</span> be arbitrary. Write <span class="math display">\[
+x=(x_1,\ldots,x_n),\qquad y=(y_1,\ldots,y_n),\qquad z=(z_1,\ldots,z_n)
+\]</span></p>
+<p>By the definition of vector addition and the associativity of addition in <span class="math inline">\(\mathbb{F}\)</span>, for each <span class="math inline">\(j=1,\ldots,n\)</span> we have</p>
+<p><span class="math display">\[
+\begin{aligned}
+\bigl((x+y)+z\bigr)_j
+&amp;=(x_j+y_j)+z_j\\
+&amp;=x_j+(y_j+z_j)\\
+&amp;=\bigl(x+(y+z)\bigr)_j
+\end{aligned}
+\]</span></p>
+<p>Since the two vectors agree in every coordinate, <span class="math inline">\((x+y)+z=x+(y+z)\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 12
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\(ab(x)=a(bx)\)</span> for all <span class="math inline">\(x\in\mathbb{F}^n\)</span> and all <span class="math inline">\(a,b\in\mathbb{F}\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(x=(x_1,\ldots,x_n)\in\mathbb{F}^n\)</span> and <span class="math inline">\(a,b\in\mathbb{F}\)</span> be arbitrary.</p>
+<p>By the definition of scalar multiplication and the associativity of multiplication in <span class="math inline">\(\mathbb{F}\)</span>, for each <span class="math inline">\(j=1,\ldots,n\)</span> we have <span class="math display">\[
+\begin{aligned}
+\bigl((ab)x\bigr)_j
+&amp;=(ab)x_j\\
+&amp;=a(bx_j)\\
+&amp;=\bigl(a(bx)\bigr)_j
+\end{aligned}
+\]</span></p>
+<p>Since the two vectors agree in every coordinate, <span class="math inline">\((ab)x=a(bx)\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 13
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\(1X=X\)</span> for all <span class="math inline">\(x\in\mathbb{F}^n\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(x=(x_1,\ldots,x_n)\in\mathbb{F}^n\)</span> be arbitrary. By the definition of scalar multiplication, <span class="math display">\[
+1x=(1x_1,\ldots,1x_n)
+\]</span></p>
+<p>Since <span class="math inline">\(1\)</span> is the multiplicative identity in <span class="math inline">\(\mathbb{F}\)</span>, we have <span class="math inline">\(1x_j=x_j\)</span> for each <span class="math inline">\(j=1,\ldots,n\)</span>. Therefore <span class="math display">\[
+1x=(x_1,\ldots,x_n)=x
+\]</span> <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 14
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\(\lambda(x+y)=\lambda x+\lambda y\)</span> for all <span class="math inline">\(\lambda\in\mathbb{F}\)</span> and all <span class="math inline">\(x,y\in\mathbb{F}^n\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(\lambda\in\mathbb{F}\)</span> and <span class="math inline">\(x,y\in\mathbb{F}^n\)</span> be arbitrary. Write <span class="math inline">\(x=(x_1,\ldots,x_n)\)</span> and <span class="math inline">\(y=(y_1,\ldots,y_n)\)</span>.</p>
+<p>By the definitions of vector addition and scalar multiplication and the distributive law in <span class="math inline">\(\mathbb{F}\)</span>, for each <span class="math inline">\(j=1,\ldots,n\)</span> we have <span class="math display">\[
+\begin{aligned}
+\bigl(\lambda(x+y)\bigr)_j
+&amp;=\lambda(x_j+y_j)\\
+&amp;=\lambda x_j+\lambda y_j\\
+&amp;=\left(\lambda x+\lambda y\right)_j
+\end{aligned}
+\]</span></p>
+<p>Since the two vectors agree in every coordinate, <span class="math inline">\(\lambda(x+y)=\lambda x+\lambda y\)</span>. <span class="math inline">\(\square\)</span></p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">注释</span>Exercise 15
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Show that <span class="math inline">\((a+b)x=ax+bx\)</span> for all <span class="math inline">\(a,b\in\mathbb{F}\)</span> and all <span class="math inline">\(x\in\mathbb{F}^n\)</span></p>
+</div>
+</div>
+<p><strong>Proof.</strong> Let <span class="math inline">\(a,b\in\mathbb{F}\)</span> and <span class="math inline">\(x=(x_1,\ldots,x_n)\in\mathbb{F}^n\)</span> be arbitrary.</p>
+<p>By the definitions of vector addition and scalar multiplication and the distributive law in <span class="math inline">\(\mathbb{F}\)</span>, for each <span class="math inline">\(j=1,\ldots,n\)</span> we have <span class="math display">\[
+\begin{aligned}
+\bigl((a+b)x\bigr)_j
+&amp;=(a+b)x_j\\
+&amp;=ax_j+bx_j\\
+&amp;=(ax+bx)_j
+\end{aligned}
+\]</span></p>
+<p>Since the two vectors agree in every coordinate, <span class="math inline">\((a+b)x=ax+bx\)</span>. <span class="math inline">\(\square\)</span></p>
 
 
 
